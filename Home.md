@@ -17,6 +17,9 @@ New to the build? Follow these guides in order:
 
 ### 2. Flash the Firmware
 
+>[!IMPORTANT]
+> If you purchased a build you do NOT need to flash firmware as it comes loaded and tested on the device out of the box
+
 For the default experience with ZMK Studio support, you will need to flash the firmware to both halves of the keyboard. To proceed, you will need a:
 - USB-C cable
 - Computer
