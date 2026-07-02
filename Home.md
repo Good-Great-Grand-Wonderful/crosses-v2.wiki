@@ -54,16 +54,24 @@ Now that your keyboard is assembled and flashed, it's time to connect it to your
 > You're able to connect to multiple Bluetooth devices. The default firmware has Bluetooth device selection in the lower layer.
 ---
 
+## Customizing Your Trackballs
+
+Connect the right side to host with a USB cable and [go here](https://trackball-config.vincentfranco.com/) while using Chrome or Edge
+
+
 ## Customizing Your Keymap
 
 ### Option A: ZMK Studio (Easiest)
 
 ZMK Studio lets you remap keys in real-time without reflashing—perfect for quick tweaks and experimentation. The pre-built firmware is already ZMK Studio compatible.
 
+>[!NOTE]
+> To implement programming-free trackball modifications, we've disabled the ability to use USB for ZMK Studio
+
 | Platform | How to Connect |
 | --- | --- |
-| [Web app](https://zmk.studio/) | USB only (Chrome or Edge) |
-| [Desktop app](https://github.com/zmkfirmware/zmk-studio/releases) | USB or Bluetooth (Linux, macOS, Windows) |
+| [Web app](https://zmks.phdesign.cc/) | Bluetooth only (Chrome or Edge) |
+| [Desktop app](https://zmks.phdesign.cc/download) | Bluetooth only (Linux, macOS, Windows) |
 
 ### Option B: Custom Firmware (Advanced)
 
